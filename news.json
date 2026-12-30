@@ -1,5 +1,17 @@
 [
   {
+    "slug": "the-blade",
+    "game": "negative-space",
+    "title": "How long can you stand still?",
+    "body": [
+      "A ledge buys you a moment to think. Spend too long on it and the blade overhead starts to pick up speed.",
+      "Try watching the two speed readings at the top of the screen on your next drop. As you fall through a string of gaps, you build speed. Land on a platform and the blade gets a chance to catch up.",
+      "That changes which gap looks tempting. The nearest one gets you off this ledge quickly. A longer walk might line you up with three clear drops in a row.",
+      "Here’s a small challenge for First Drop. Try to pick your second gap while you’re still falling towards the first."
+    ],
+    "date": "2026-12-30"
+  },
+  {
     "slug": "aim-with-your-feet",
     "game": "set-me-free",
     "date": "2026-12-14",
